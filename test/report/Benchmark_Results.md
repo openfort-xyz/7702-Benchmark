@@ -47,7 +47,7 @@ Transfer ERC20 tokens to recipient.
 
 ### Batch Operations (10 Calls)
 
-Execute 10 empty calls in single transaction.
+Execute 10 erc20 transfer calls in single transaction.
 
 | Key Type | Direct | ERC4337 | ERC4337 Sponsored | ERC4337 Sponsored ERC20 |
 |----------|--------|----------|-------------|------------------|
